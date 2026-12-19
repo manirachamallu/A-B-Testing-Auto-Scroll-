@@ -4,7 +4,7 @@ A portfolio A/B testing project. It tests whether putting a one-tap **Auto-Scrol
 
 > This is a concept study with **simulated data**. It is not an Instagram change, and no real users were involved.
 
-![Before and after mockups](docs/mockups_before_after.jpg)
+![Before and after mockups](docs/docs/mockups_before_after.jpg)
 
 ## Results at a glance
 | Metric | Control | Treatment | Lift |
@@ -30,9 +30,9 @@ Night viewers and 13-34 year olds gain the most. Sessions with Auto-Scroll on av
 ## Repository
 | Path | What it is |
 |---|---|
-| `docs/Experiment_Report_Simulated.pdf` | Full experiment report |
-| `docs/Case_Study_Auto-Scroll_Reels.pdf` | Portfolio case study |
-| `docs/experiment_setup_plan.md` | Setup plan: events, properties, metrics |
+| `docs/docs/Experiment_Report_Simulated.pdf` | Full experiment report |
+| `docs/docs/Case_Study_Auto-Scroll_Reels.pdf` | Portfolio case study |
+| `docs/docs/experiment_setup_plan.md` | Setup plan: events, properties, metrics |
 | `simulation/simulate_autoscroll.js` | Seeded user and event simulator (Node or browser) |
 | `simulation/export_csv.js` | Regenerates the full event CSV |
 | `simulation/expected_results.md` | Results tables computed in Python |
